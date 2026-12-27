@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "BuyerSays: what buyers actually say",
+  "short_name": "BuyerSays",
+  "version": "0.7.0",
+  "description": "Reads the reviews on a shopping page and sums up what buyers like and complain about, in their own words.",
+  "minimum_chrome_version": "116",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "js": [
+        "sum.js",
+        "shops.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
