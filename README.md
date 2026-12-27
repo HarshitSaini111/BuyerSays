@@ -15,7 +15,7 @@ Open a product on a shopping site and press **Sum up the reviews** in the bottom
 
 | Shop | Reviews it reads |
 |---|---|
-| Flipkart, Myntra, Nykaa, Snapdeal, Ajio, and shops that use Judge.me | Reviews from many pages, not only the ones on screen |
+| Flipkart, Myntra, Nykaa, Snapdeal, Ajio, and shops that use Judge.me | Goes through the review pages for you, so you don't have to open them |
 | Meesho | All that Meesho gives out |
 | Amazon | The ones on the product page, plus the ratings of all buyers. Amazon keeps the rest behind sign-in |
 | Other shops | The ones on the page, where it can find them |
