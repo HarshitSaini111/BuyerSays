@@ -119,7 +119,7 @@ function percent(total) {
 function percentPicker(total, onchange) {
   const select = el('select');
   select.setAttribute('aria-label', 'Share of the reviews to read');
-  select.title = `Share of the reviews to read. At most ${MAX.toLocaleString('en-IN')} are read, because shops give out no more.`;
+  select.title = 'Share of the reviews to read. More reviews take longer.';
   select.append(...PERCENTS.map(p => new Option(`${p}%`, p)));
   select.value = percent(total);
   select.onchange = () => {

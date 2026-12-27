@@ -15,12 +15,12 @@ Open a product on a shopping site and press **Sum up the reviews** in the bottom
 
 | Shop | Reviews it reads |
 |---|---|
-| Flipkart, Myntra, Nykaa, Snapdeal, Ajio, and shops that use Judge.me | Up to 2,000 per product |
+| Flipkart, Myntra, Nykaa, Snapdeal, Ajio, and shops that use Judge.me | Reviews from many pages, not only the ones on screen |
 | Meesho | All that Meesho gives out |
 | Amazon | The ones on the product page, plus the ratings of all buyers. Amazon keeps the rest behind sign-in |
 | Other shops | The ones on the page, where it can find them |
 
-The percentage next to the button is the share of the reviews to read. More reviews take longer.
+The percentage next to the button is the share of the reviews to read. More reviews take longer. For very popular products it reads a large sample, because shops do not give out every review.
 
 ## Privacy
 
